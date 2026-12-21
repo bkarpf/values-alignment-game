@@ -1,0 +1,12 @@
+# Dependabot settings for bkarpf/values-alignment-game.
+# Written by bin/cso_dependabot.py in AIOS (068 P-06). Change that script, not this file.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/"
+    schedule:
+      interval: "daily"
+    target-branch: "master"
+    cooldown:
+      default-days: 7
